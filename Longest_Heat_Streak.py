@@ -5,18 +5,18 @@ weather_data = [ {"date": "2025-10-10", "temperature": 35.2}, {"date": "2025-10-
 # for i in range(1,len(weather_data)):
 #     pass
 
-temp = [weather['temperature'] for weather in weather_data if weather["temperature"]>30]
-print(temp)
+# temp = [weather['temperature'] for weather in weather_data if weather["temperature"]>30]
+# print(temp)
 
-consecutive = []
-current = [temp[0]]
-for i in range(1,len(temp)):
-    if temp[i] == temp[i-1]+1:
-        current.append(temp[i])
-    else:
-        consecutive.append(current)
-        current = [temp[i]]
-consecutive.append(current)   
+# consecutive = []
+# current = [temp[0]]
+# for i in range(1,len(temp)):
+#     if temp[i] == temp[i-1]+1:
+#         current.append(temp[i])
+#     else:
+#         consecutive.append(current)
+#         current = [temp[i]]
+# consecutive.append(current)   
 # print(consecutive)    
 # for group in consecutive:
 #     print(group)
